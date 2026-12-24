@@ -1,0 +1,336 @@
+/* ==============================
+   MAIN APPLICATION
+============================== */
+
+.app {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.main-content {
+    width: 90%;
+    max-width: 1200px;
+    margin: 30px auto;
+    flex: 1;
+}
+
+.page-container {
+    width: 100%;
+}
+
+
+/* ==============================
+   NAVIGATION BAR
+============================== */
+
+.navbar {
+    background: #1e40af;
+    color: white;
+    padding: 18px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+}
+
+.navbar h2 {
+    color: white;
+    font-size: 25px;
+    font-weight: 700;
+}
+
+.nav-links {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.nav-links button {
+    background: transparent;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 6px;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.nav-links button:hover {
+    background: #3b82f6;
+}
+
+
+/* ==============================
+   HEADINGS
+============================== */
+
+.page-container > h1,
+.dashboard > h1 {
+    font-size: 32px;
+    margin-bottom: 15px;
+    color: #1e3a8a;
+}
+
+.page-container > h2 {
+    margin: 30px 0 18px;
+}
+
+
+/* ==============================
+   DASHBOARD
+============================== */
+
+.dashboard {
+    padding: 20px 0;
+}
+
+.dashboard > p {
+    color: #64748b;
+    margin-bottom: 30px;
+}
+
+.dashboard-cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+    border-left: 5px solid #2563eb;
+}
+
+.card h3 {
+    color: #64748b;
+    margin-bottom: 15px;
+}
+
+.card h2 {
+    color: #1e40af;
+    font-size: 36px;
+}
+
+
+/* ==============================
+   FORMS
+============================== */
+
+.event-form-container,
+.registration-form-container {
+    background: white;
+    padding: 25px;
+    margin: 25px 0;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.event-form-container h2,
+.registration-form-container h2 {
+    margin-bottom: 20px;
+    color: #1e40af;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    outline: none;
+    background: white;
+    color: #1e293b;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+label {
+    font-weight: 600;
+    color: #334155;
+}
+
+
+/* ==============================
+   BUTTONS
+============================== */
+
+form button {
+    background: #2563eb;
+    color: white;
+    padding: 13px;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+form button:hover {
+    background: #1e40af;
+}
+
+form button:disabled {
+    background: #94a3b8;
+    cursor: not-allowed;
+}
+
+.delete-btn {
+    background: #dc2626;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 6px;
+    margin-top: 12px;
+}
+
+.delete-btn:hover {
+    background: #991b1b;
+}
+
+
+/* ==============================
+   EVENT LIST
+============================== */
+
+.event-list {
+    margin-top: 30px;
+}
+
+.event-list > h2 {
+    margin-bottom: 20px;
+}
+
+.event-cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.event-card {
+    background: white;
+    padding: 22px;
+    border-radius: 12px;
+    border-top: 4px solid #2563eb;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.event-card h3 {
+    color: #1e40af;
+    margin-bottom: 12px;
+    font-size: 21px;
+}
+
+.event-card p {
+    color: #64748b;
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
+
+/* ==============================
+   REGISTRATION TABLE
+============================== */
+
+.registration-table-container {
+    width: 100%;
+    overflow-x: auto;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+table {
+    min-width: 650px;
+    text-align: left;
+}
+
+th {
+    background: #1e40af;
+    color: white;
+    padding: 15px;
+}
+
+td {
+    padding: 14px 15px;
+    border-bottom: 1px solid #e2e8f0;
+    color: #475569;
+}
+
+tbody tr:hover {
+    background: #eff6ff;
+}
+
+
+/* ==============================
+   FOOTER
+============================== */
+
+.footer {
+    background: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: auto;
+}
+
+.footer p {
+    font-size: 14px;
+}
+
+
+/* ==============================
+   RESPONSIVE DESIGN
+============================== */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .nav-links {
+        justify-content: center;
+    }
+
+    .main-content {
+        width: 94%;
+    }
+
+    .dashboard-cards,
+    .event-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .page-container > h1,
+    .dashboard > h1 {
+        font-size: 26px;
+    }
+
+    .event-form-container,
+    .registration-form-container {
+        padding: 18px;
+    }
+}
